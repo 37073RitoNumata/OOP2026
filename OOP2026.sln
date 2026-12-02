@@ -183,6 +183,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextFileProcessorDI", "Chap
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercise03", "Chapter15\演習問題\Exercise03\Exercise03.csproj", "{AA09E515-27E7-47FC-B8E5-4D1569D7C433}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "VibeCoding", "VibeCoding", "{116B80B2-62F2-48BC-BCF2-560DF5E48235}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherApp", "VibeCoding\WeatherApp\WeatherApp.csproj", "{82D39036-7D0A-4952-9F76-8F1A86C54591}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -409,6 +413,10 @@ Global
 		{AA09E515-27E7-47FC-B8E5-4D1569D7C433}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{AA09E515-27E7-47FC-B8E5-4D1569D7C433}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{AA09E515-27E7-47FC-B8E5-4D1569D7C433}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82D39036-7D0A-4952-9F76-8F1A86C54591}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82D39036-7D0A-4952-9F76-8F1A86C54591}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82D39036-7D0A-4952-9F76-8F1A86C54591}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82D39036-7D0A-4952-9F76-8F1A86C54591}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -489,6 +497,7 @@ Global
 		{36584134-F84D-788A-7128-4286652F521F} = {8AF1FA82-51ED-4ECC-8951-9C2901FD49D4}
 		{5B06BA6F-FF7B-3890-C506-125F92C9DDAE} = {8AF1FA82-51ED-4ECC-8951-9C2901FD49D4}
 		{AA09E515-27E7-47FC-B8E5-4D1569D7C433} = {8643C0C6-8C14-46BE-8A74-D81CB714B442}
+		{82D39036-7D0A-4952-9F76-8F1A86C54591} = {116B80B2-62F2-48BC-BCF2-560DF5E48235}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {C2C14FAB-230A-4A82-9C07-F36D43BD6E54}
